@@ -1,0 +1,8 @@
+
+   
+Nmae: Anzo Allan Aron Praise
+Reg No.: VU-DIT-2607-2941-DAY
+Part Done: Process, Token Tier and Output
+File: src/cw1_go3.c
+Details: Add the process, token tier and output
+Date: 23 Dec 2026
