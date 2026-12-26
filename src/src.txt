@@ -1,0 +1,21 @@
+/* 4-9. Process (integer division rounds down) */
+    after_service = amount_paid - SERVICE_CHARGE;
+    vat_amount    = (after_service * VAT_PERCENT) / 100;
+    energy_value  = after_service - vat_amount;
+    units_kwh     = energy_value / UNIT_PRICE;
+    remainder_ugx = energy_value % UNIT_PRICE;
+
+    if (remainder_ugx > 0) {
+        needed_for_next = UNIT_PRICE - remainder_ugx;
+    } else {
+        needed_for_next = 0;
+    }
+
+    /* 10. Token tier */
+    if (amount_paid < STANDARD_FROM) {
+        tier = "Small";
+    } else if (amount_paid < BULK_FROM) {
+        tier = "Standard";
+    } else {
+        tier = "Bulk";
+    }
