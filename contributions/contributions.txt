@@ -41,24 +41,6 @@ Commit ID: e4f087e - Add row 5 6 7 testing by Nsubuga Ramathan
 Date: 24 Dec 2026
 
 
-
-Name: NABAHWANA KAUTHARAH
-Reg. number: VU-BCD-2607-3234-DAY
-Role: Tester and Documenter
-
-What I produced:
-- Test screenshots for rows 0,1,2,3,8 and 9.
-- Personal test row screenshot (row4_Nabahwana_Kautharah.png)
-- DESIGN_DECISIONS.txt
-- README.txt updates (repo details, member list, extensions)
-
-My main commits (short commit IDs):
-commit:1485fda
-commit: fadbd8f
-commit: 7c8a02e
-Commit: c4581f5
-Commit: 8159b14
-
 Name: ByaruhangaArnold
 
 Reg. number: VU-BSF-2607-0190-DAY
