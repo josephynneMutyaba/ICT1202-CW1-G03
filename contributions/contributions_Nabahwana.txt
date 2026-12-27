@@ -8,7 +8,7 @@ What I produced:
 - DESIGN_DECISIONS.txt
 - README.txt updates (repo details, member list, extensions)
 
-My main commits (short commit IDs):
+My main commits:
 commit:1485fda
 commit: fadbd8f
 commit: 7c8a02e
