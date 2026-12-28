@@ -14,6 +14,7 @@ Verified math for VAT, energy, units and leftover are correct.
 Part Done: Personal Test - Row 8
 File: tests/row8_Nsubuga.png
 Details: Tested Amount paid = 4999. Expected: Rejected - Amount must be 5,000 to 500,000 UGX, no slip printed. Result: PASS - Program rejected 4999 correctly.
+Main commits;
 Commit ID: 42071c3 - Add Row 8 Personal test - 4999 below minimum
 Commit ID: 158cf6b - Add test 3
 Commit ID: 3ad8e67 - Add full testing -4 tests PASS with reasons
