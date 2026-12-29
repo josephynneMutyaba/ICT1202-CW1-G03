@@ -1,0 +1,11 @@
+NAME: Munoga Favour
+REG NUMBER: VU-BCS-2607-3892-DAY
+ROLE:  Pseudocode Writer
+
+WHAT I PRODUCED:
+The final copy of the pseudocode and specified the two writers.
+Personal test row screenshot on row 2
+
+MY MAIN COMMITS:
+cb3e403: Adding personal test for row 2
+3078357: Adding pseudocode for the project

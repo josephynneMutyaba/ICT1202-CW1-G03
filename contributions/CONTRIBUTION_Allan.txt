@@ -1,0 +1,12 @@
+Name:        Bwambale Allan
+Reg. number: VU-BSF-2607-0250-DAY
+Role:        Pseudocode Writer
+
+What I produced:
+The final copy of the pseudocode and specified the two writers.
+Personal test row screenshot on row 0
+
+My main commits:
+7880d90 Pseudocode was by Allan.B and Favor
+9b5e129 Valid test image for Row 0 by Bwambale Allan.
+7e2896d Modified Pseudocode

@@ -1,7 +1,7 @@
-PSEUDOCODE: (CW1 Case 13 Version A)
-CASE: Power, Water and Solar Bills
-CLIENT: Nuru Power Billing
-GROUP: G03
+//PSEUDOCODE: (CW1 Case 13 Version A)
+//CASE: Power, Water and Solar Bills
+//CLIENT: Nuru Power Billing
+//GROUP: G03
 
 START
     CONSTANT SERVICE_CHARGE = 2000
