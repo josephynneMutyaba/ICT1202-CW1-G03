@@ -7,5 +7,5 @@ The final copy of the pseudocode and specified the two writers.
 Personal test row screenshot on row 2
 
 MY MAIN COMMITS:
-cb3e4033b65280e5c2e651ba0160ea0917addcff: Adding personal test for row 2
-30783576019d950c2ecd62dc561b9cd4e9212fb7: Adding pseudocode for the project
+cb3e403: Adding personal test for row 2
+3078357: Adding pseudocode for the project
