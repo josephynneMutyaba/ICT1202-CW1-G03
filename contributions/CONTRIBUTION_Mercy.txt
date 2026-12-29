@@ -1,0 +1,15 @@
+Name: Kafeero Mirembe Mercy
+Reg number: VU-BCD-2607-441-DAY
+Role: Code Developer
+What I produced:
+  -The program banner and constants (src/cw1_g03.c)
+  -The amount input and validation (rejects bad input, no slip printed)
+  -Updated cw1_g03.c and removed the old design.txt
+  -Resolved merge conflicts and macros in cw1_g03.c
+  -My personal test row screenshot (tests/row1_MirembeMercy.png)
+
+My Main commits:
+30feaec Add banner and amount input validation to token calculator.
+fd46b38 Update cw1_g03.c and remove design.txt
+8e6c6f4 Resolve merge conflicts and macros in cw1_g03.c
+d953118 Add test row 1 screenshot.

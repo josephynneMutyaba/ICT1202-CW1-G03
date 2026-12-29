@@ -1,0 +1,15 @@
+Name: Nalweyiso Josephine
+Reg number: VU-BSF-2607-4195-DAY
+Role: Flowchart developer and group leader
+What I produced:
+-Set up the repository folders and data files(analysis,contributions, design, src, tests)
+-Renamed the Analysis folder to lowercase
+-First version of the prepaid token calculation code
+-The program flowchart (deisgn/flowchart.pdf) with Ceaser.
+-My personal test row screenshot (tests/row5_JosephineNalweyiso.png)
+My main commits 
+e7cfea8 setup folders and data files
+b8b7c21 Rename Analysis folder to lowercase
+299bf4c Add prepaid power token calculation
+6855d3f Add flowchart for prepaid token calculator
+b0e00d8 Add personal test row screenshot
