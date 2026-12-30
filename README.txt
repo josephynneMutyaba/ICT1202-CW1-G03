@@ -1,6 +1,6 @@
-Repository: https://github.com/josephynneMutyaba/ICT1202-CW1-G03.git
+Repository: https://github.com/josephynneMutyaba/ICT1202-CW1-G03
 Final tag: cw1-final
-Commit ID:4dfe24686481124acff4e78b60ca9605076d5a5f
+Commit ID: a3be68b10ade8ac6eb5b96c43ef0deddb85e5b9f
 
 
 
